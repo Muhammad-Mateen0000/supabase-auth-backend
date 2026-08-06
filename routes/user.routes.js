@@ -18,31 +18,17 @@ import {
 
 const router = express.Router();
 
-router.post(
-  "/signup",
-  signupValidation,
-  validate,
-  signup
-);
+router.post("/signup", signupValidation, validate, signup);
 
-router.post(
-  "/login",
-  loginValidation,
-  validate,
-  login
-);
+router.post("/login", loginValidation, validate, login);
 
 router.post(
   "/forgot-password",
   forgotPasswordValidation,
   validate,
-  forgotPassword
+  forgotPassword,
 );
 
-router.get(
-  "/me",
-  authenticateUser,
-  getCurrentUser
-);
+router.get("/me", authenticateUser, getCurrentUser);
 
 export default router;
